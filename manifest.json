@@ -11,8 +11,8 @@
  "app": {
   "version": "1.1.0",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "0d22ff419fd095f6219268bc1f7f1b413add2dbd5eb9778b9025e6dd45e36ea3",
-  "size": 922187,
+  "sha256": "761d1513736121768a8ab41b0256b8f8114a98a0179944a21b304b21fa914a5c",
+  "size": 922396,
   "notes": "Self-updating app with zone maps"
  }
 }
