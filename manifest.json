@@ -1,18 +1,11 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.15.1921",
- "lastUpdated": "2026-12-15T19:21:29+00:00",
- "patch": "1.0.0b Hotfix 2",
+ "dataVersion": "2026.12.16.1301",
+ "lastUpdated": "2026-12-16T13:01:10+00:00",
+ "patch": "1.0.0b Hotfix 3",
  "data": {
   "url": "guide_data.json",
-  "sha256": "87021c453d23a36f695463503f73c475b3c4ed250b383bad2314812799cab59d",
-  "size": 916926
- },
- "app": {
-  "version": "1.1.0",
-  "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "761d1513736121768a8ab41b0256b8f8114a98a0179944a21b304b21fa914a5c",
-  "size": 922396,
-  "notes": "Self-updating app with zone maps"
+  "sha256": "f4905fd22988e84c1da5f6541b3ec0cd243e92d442fde55f34e836469bcc1d93",
+  "size": 917323
  }
 }
