@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.18.1342",
- "lastUpdated": "2026-12-18T13:42:45+00:00",
+ "dataVersion": "2026.12.18.1417",
+ "lastUpdated": "2026-12-18T14:17:06+00:00",
  "patch": "1.0.0c Hotfix 5",
  "data": {
   "url": "guide_data.json",
-  "sha256": "8cc3d700c1de018668a322bf8296bc2bd413361bbf6c082973625cae96350946",
-  "size": 1263792
+  "sha256": "77acec53d01fe2990898df103d98d3e22762d8b995dde7bfa7f6fc89d9ca1727",
+  "size": 2938265
  },
  "app": {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "bf5f2dbaf2ecc7ed2a73992b8531148a17078dbb9dac7a21671f01db638d83c8",
-  "size": 1001324,
-  "notes": "App 1.2.0: new Item Lookup tab with 617 Sorceress / cold items and where to get them (search, category filter, cold-only filter)."
+  "sha256": "7089d336f7ad66d8c8188f03eb97359accc0e1f5e44bd5fa75dc5818f804c024",
+  "size": 1278306,
+  "notes": "App 1.3.0: 10-class character build manager (MorgainLeFaye preloaded), full 3,732-item PoE2 1.0 database, and PoB2 / 1.0 meta build importer."
  }
 }
