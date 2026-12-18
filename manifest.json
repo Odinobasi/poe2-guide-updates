@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.17.1259",
- "lastUpdated": "2026-12-17T12:59:17+00:00",
- "patch": "1.0.0c Hotfix 3",
+ "dataVersion": "2026.12.18.1257",
+ "lastUpdated": "2026-12-18T12:57:55+00:00",
+ "patch": "1.0.0c Hotfix 5",
  "data": {
   "url": "guide_data.json",
-  "sha256": "c84a5595753cd32fe167414eb9e6ae4c1ee75a292594262c886474bf4b1c2e70",
-  "size": 919740
+  "sha256": "a8c6c0ffbe8613e5d5a2a4d93de3d19d8f07d13342554cd1cf082c1add8e2e0d",
+  "size": 920594
  }
 }
