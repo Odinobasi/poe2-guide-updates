@@ -9,10 +9,10 @@
   "size": 2938265
  },
  "app": {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "785535d948381b5e1d5da73b81efb940715322183a582d3d6db5a602db0c3521",
-  "size": 1288163,
-  "notes": "App 1.4.0: Active character build now drives the entire app \u2014 window title, top banner, Active build switcher, Passive Tree, Skills & Supports, Gear, Overview, Ascendancy, Leveling, Attributes, and Pick Order all switch live when you select or import any character (including PoB2 XMLs like Shield Wall Titan)."
+  "sha256": "a299dc5ff2ba30303d4284e7eaed211a33ff26e6aeebb00be564f3604890e809",
+  "size": 1301263,
+  "notes": "App 1.4.1: Fixed blank dynamic tabs (Pick Order, Attributes, Leveling, Overview, Ascendancy, Skills, Gear, Mechanics, Defenses, Endgame) for all non-Sorceress characters, added automatic Str/Dex/Int calculation from class base + passive tree, name-based passive resolution, never-blank tab synthesis for future imports, and auto-upgraded Michael's Odinobasi (Warrior - Shield Wall Titan) build with all 144 passives, 12 skills, 16 gear slots, and Level 1-Endgame path."
  }
 }
