@@ -9,10 +9,10 @@
   "size": 2938265
  },
  "app": {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "7089d336f7ad66d8c8188f03eb97359accc0e1f5e44bd5fa75dc5818f804c024",
-  "size": 1278306,
-  "notes": "App 1.3.0: 10-class character build manager (MorgainLeFaye preloaded), full 3,732-item PoE2 1.0 database, and PoB2 / 1.0 meta build importer."
+  "sha256": "785535d948381b5e1d5da73b81efb940715322183a582d3d6db5a602db0c3521",
+  "size": 1288163,
+  "notes": "App 1.4.0: Active character build now drives the entire app \u2014 window title, top banner, Active build switcher, Passive Tree, Skills & Supports, Gear, Overview, Ascendancy, Leveling, Attributes, and Pick Order all switch live when you select or import any character (including PoB2 XMLs like Shield Wall Titan)."
  }
 }
