@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.18.1417",
- "lastUpdated": "2026-12-18T14:17:06+00:00",
+ "dataVersion": "2026.12.21.1215",
+ "lastUpdated": "2026-12-21T12:15:36+00:00",
  "patch": "1.0.0c Hotfix 5",
  "data": {
   "url": "guide_data.json",
-  "sha256": "77acec53d01fe2990898df103d98d3e22762d8b995dde7bfa7f6fc89d9ca1727",
-  "size": 2938265
+  "sha256": "98b140bc68c4ff3d035684be60327c5de5809142e05ac0d9db939d0f3f799db2",
+  "size": 3047438
  },
  "app": {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "a299dc5ff2ba30303d4284e7eaed211a33ff26e6aeebb00be564f3604890e809",
-  "size": 1301263,
-  "notes": "App 1.4.1: Fixed blank dynamic tabs (Pick Order, Attributes, Leveling, Overview, Ascendancy, Skills, Gear, Mechanics, Defenses, Endgame) for all non-Sorceress characters, added automatic Str/Dex/Int calculation from class base + passive tree, name-based passive resolution, never-blank tab synthesis for future imports, and auto-upgraded Michael's Odinobasi (Warrior - Shield Wall Titan) build with all 144 passives, 12 skills, 16 gear slots, and Level 1-Endgame path."
+  "sha256": "b3ded91bd705c96a845d83fb3f5c68d8592f7ae2194f909d4aa0dee00bf55b99",
+  "size": 2046235,
+  "notes": "App 1.5.0: Official PoE2 1.0 .build file import (JSON + compressed + PoB2 XML/code), dynamic Ability & Mechanics tab (e.g. Shield Wall & Mechanics for Odinobasi, Freeze & Mechanics for MorgainLeFaye), and Gear tab item visuals cached locally at runtime from public CDN URLs."
  }
 }
