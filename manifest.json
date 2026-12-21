@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.21.1215",
- "lastUpdated": "2026-12-21T12:15:36+00:00",
+ "dataVersion": "2026.12.21.1319",
+ "lastUpdated": "2026-12-21T13:19:23+00:00",
  "patch": "1.0.0c Hotfix 5",
  "data": {
   "url": "guide_data.json",
-  "sha256": "98b140bc68c4ff3d035684be60327c5de5809142e05ac0d9db939d0f3f799db2",
+  "sha256": "a51f2958da5da90ed7e62a1d416ada0acfd00a9f48c02f09374f94f5fd2a999f",
   "size": 3047438
  },
  "app": {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "b3ded91bd705c96a845d83fb3f5c68d8592f7ae2194f909d4aa0dee00bf55b99",
-  "size": 2046235,
-  "notes": "App 1.5.0: Official PoE2 1.0 .build file import (JSON + compressed + PoB2 XML/code), dynamic Ability & Mechanics tab (e.g. Shield Wall & Mechanics for Odinobasi, Freeze & Mechanics for MorgainLeFaye), and Gear tab item visuals cached locally at runtime from public CDN URLs."
+  "sha256": "9d819f97f2030ff011a6e9aa60d841c5b3760b56a8ac14ed3b0f53c4e062bf42",
+  "size": 2059757,
+  "notes": "App 1.6.0: Added per-character Gem Cutting tab (verified PoE2 1.0 Uncut Skill/Spirit/Support & Lineage drop schedule) and redesigned Leveling tab into a clean, spaced 7-stage Level 1 to Level 100 progression path for Odinobasi, MorgainLeFaye, and all future characters."
  }
 }
