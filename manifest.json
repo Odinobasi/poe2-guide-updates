@@ -9,10 +9,10 @@
   "size": 3052242
  },
  "app": {
-  "version": "1.7.3",
+  "version": "1.7.4",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "c8586471f04d3a959975d3d40904a49aaf0259f862185ed94740423229a061f7",
-  "size": 2213123,
-  "notes": "v1.7.3: Item Lookup 'Cold / ice only' replaced by a per-character build filter (Cold Sorceress, Shield Wall Titan, or derived from any imported build; hidden for builds with no clear focus); new Wiki tab searching poe2wiki.net in-app; main window size/position/maximized state restored across launches and clamped to connected screens."
+  "sha256": "59cf066e60bb8670881246b68bb68c9f8bfde9cd0f3d9ca4bb1932d5551dbbaf",
+  "size": 2218793,
+  "notes": "v1.7.4: layout and clipping fixes across every tab. Wiki toolbar now sizes buttons to their text, wraps onto extra rows when narrow, and moves its status line to its own row instead of cutting it off at the right edge; menu bar keeps Active build / Jump to on one row; status bar hides lower-priority text instead of clipping; Market toolbars, quick-search buttons, detail text and column headers no longer overlap or clip; Item Lookup list widens for long item names; passive tree side panel stays within its width and scrolls on very short windows."
  }
 }
