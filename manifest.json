@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.21.1749",
- "lastUpdated": "2026-12-21T17:49:51+00:00",
+ "dataVersion": "2026.12.25.0636",
+ "lastUpdated": "2026-12-25T11:36:00+00:00",
  "patch": "1.0.0c Hotfix 5",
  "data": {
   "url": "guide_data.json",
-  "sha256": "d590804c828b522eef425a7d56507a3132a6a4659a05407faf0cd0db6f321c41",
+  "sha256": "eb5ff3e2cc46086252bcb460ae848f3058bc9480c4684f3e64c20202c9a448e9",
   "size": 3047438
  },
  "app": {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "c5f0223674c44d559dc2b9512bd4481b625739624353a8fd43c25dad492746cc",
-  "size": 2148292,
-  "notes": "App 1.7.0: Added live PoE2 1.0 Market tab (poe2scout.com prices, Divine/Exalt rate, instant search, active-build quick-search chips, and custom Trade2 rare gear search) + complete .build file importer fix (5,443-entry passive & ascendancy text-ID lookup, 2,185-entry gem ID lookup, Weapon 2/Flask/Charm slot mapping, and full parity with .xml imports across all character tabs)."
+  "sha256": "1cd04aab5b180d6b0dc4d9e013252ef94b4c377cee21914ea308a2cc85a5c584",
+  "size": 2178865,
+  "notes": "App 1.7.1: Warrior attribute travel nodes now show explicit Strength/Dexterity/Intelligence choices. Odinobasi Shield Wall Titan assigns all 36 +5 attribute nodes (10 Strength, 10 Dexterity, 16 Intelligence) on the Passive Tree, Pick Order, and Attributes tabs, with totals and the gem/gear requirement table. PoB2 XML Overrides and .build attribute choices are imported; other builds get computed choices, defaulting leftover nodes to the class primary attribute."
  }
 }
