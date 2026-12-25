@@ -9,10 +9,10 @@
   "size": 3052242
  },
  "app": {
-  "version": "1.7.2",
+  "version": "1.7.3",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "8086d68a5a180f2a06791628cd66051a52c80e6ee0c51baf832d8905188c835c",
-  "size": 2181956,
-  "notes": "PoE2 1.0.1 + Hotfixes 1-5: updated Potent Incantation, Stormweaver, passive tree data (Breath of Ice, Frostwalker), and jewellery notes."
+  "sha256": "c8586471f04d3a959975d3d40904a49aaf0259f862185ed94740423229a061f7",
+  "size": 2213123,
+  "notes": "v1.7.3: Item Lookup 'Cold / ice only' replaced by a per-character build filter (Cold Sorceress, Shield Wall Titan, or derived from any imported build; hidden for builds with no clear focus); new Wiki tab searching poe2wiki.net in-app; main window size/position/maximized state restored across launches and clamped to connected screens."
  }
 }
