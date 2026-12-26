@@ -9,10 +9,10 @@
   "size": 3052242
  },
  "app": {
-  "version": "1.7.5",
+  "version": "1.8.0",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "427121c718d1344dcceff2190dcd9583526e85fcdd36d639860d5d5a2b354865",
-  "size": 2235945,
-  "notes": "v1.7.5: Server Status tab next to Wiki. Checks official Path of Exile and Path of Exile 2 sites, the official PoE2 trade leagues API, Steam player count and news, Down for Everyone or Just Me, poe2scout, GGG Tracker, and AllPatchNotes, with browser quick links for Downdetector, @pathofexile on X, and r/PathOfExile2. Runs a live check when the tab opens and whenever Check Status is clicked. Re-checks every 60 seconds only while servers are offline, down, or in maintenance, and stops once they are online. Also hides the Active build menu label at the 900x600 minimum size when it would be laid out past the right edge."
+  "sha256": "e6139da7df370e3ec85b8da37a5e5f6806bb1404acc6adc338a150238dce3b99",
+  "size": 2285114,
+  "notes": "v1.8.0: Full Quality-of-Life suite adding 5 new all-in-one tabs \u2014 Item Checker (Ctrl+C clipboard item parser, active-build upgrade score, Market price lookup, and Trade2 link), Crafting & Augments reference (PoE 2 1.0 orbs, Omens, Essences, Runes, Soul Cores, Orb of Extraction & Socket-Bound rules, plus active-build crafting priorities), Endgame & Waystones (build-aware Waystone mod warnings, Pinnacle Boss unlock steps, and League Reward table), Per-Character Campaign & Trial Checklist (persistent Passive Skill Books, Spirit, Resist/Stat bonuses, and Ascendancy Trials per character), and Loot Filter Helper (one-click official NeverSink PoE 2 filter download/install + color/sound legend)."
  }
 }
