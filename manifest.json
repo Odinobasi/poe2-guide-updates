@@ -9,10 +9,10 @@
   "size": 3052242
  },
  "app": {
-  "version": "1.7.4",
+  "version": "1.7.5",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "59cf066e60bb8670881246b68bb68c9f8bfde9cd0f3d9ca4bb1932d5551dbbaf",
-  "size": 2218793,
-  "notes": "v1.7.4: layout and clipping fixes across every tab. Wiki toolbar now sizes buttons to their text, wraps onto extra rows when narrow, and moves its status line to its own row instead of cutting it off at the right edge; menu bar keeps Active build / Jump to on one row; status bar hides lower-priority text instead of clipping; Market toolbars, quick-search buttons, detail text and column headers no longer overlap or clip; Item Lookup list widens for long item names; passive tree side panel stays within its width and scrolls on very short windows."
+  "sha256": "427121c718d1344dcceff2190dcd9583526e85fcdd36d639860d5d5a2b354865",
+  "size": 2235945,
+  "notes": "v1.7.5: Server Status tab next to Wiki. Checks official Path of Exile and Path of Exile 2 sites, the official PoE2 trade leagues API, Steam player count and news, Down for Everyone or Just Me, poe2scout, GGG Tracker, and AllPatchNotes, with browser quick links for Downdetector, @pathofexile on X, and r/PathOfExile2. Runs a live check when the tab opens and whenever Check Status is clicked. Re-checks every 60 seconds only while servers are offline, down, or in maintenance, and stops once they are online. Also hides the Active build menu label at the 900x600 minimum size when it would be laid out past the right edge."
  }
 }
