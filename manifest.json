@@ -9,10 +9,10 @@
   "size": 3052242
  },
  "app": {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "e6139da7df370e3ec85b8da37a5e5f6806bb1404acc6adc338a150238dce3b99",
-  "size": 2285114,
-  "notes": "v1.8.0: Full Quality-of-Life suite adding 5 new all-in-one tabs \u2014 Item Checker (Ctrl+C clipboard item parser, active-build upgrade score, Market price lookup, and Trade2 link), Crafting & Augments reference (PoE 2 1.0 orbs, Omens, Essences, Runes, Soul Cores, Orb of Extraction & Socket-Bound rules, plus active-build crafting priorities), Endgame & Waystones (build-aware Waystone mod warnings, Pinnacle Boss unlock steps, and League Reward table), Per-Character Campaign & Trial Checklist (persistent Passive Skill Books, Spirit, Resist/Stat bonuses, and Ascendancy Trials per character), and Loot Filter Helper (one-click official NeverSink PoE 2 filter download/install + color/sound legend)."
+  "sha256": "6c2d39c9fdbb6d5aa7be3da43aaaa0e7e426fb345379360c8cf4910846f8dfc8",
+  "size": 2289138,
+  "notes": "v1.8.1: Tabs reorganized into logical groups - Build & Character (Overview, Characters, Ascendancy, Skills & Supports, Gem Cutting, Passive Tree, Pick Order, Attributes, Defenses, Freeze & Mechanics, Leveling, Checklist), Gear, Crafting & Economy (Gear, Item Lookup, Item Checker, Crafting & Augments, Market, Loot Filter), World & Endgame (Zone Maps, Endgame & Gaps, Endgame & Waystones), Reference & System (Patch Changelog, Sources, Wiki, Server Status). Tab navigation, View menu, Jump to list and cross-tab jumps follow the new order, and the last-opened tab is remembered by name so it restores correctly after the update."
  }
 }
