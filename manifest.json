@@ -9,10 +9,10 @@
   "size": 3053005
  },
  "app": {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "6c2d39c9fdbb6d5aa7be3da43aaaa0e7e426fb345379360c8cf4910846f8dfc8",
-  "size": 2289138,
-  "notes": "v1.8.1: Tabs reorganized into logical groups - Build & Character (Overview, Characters, Ascendancy, Skills & Supports, Gem Cutting, Passive Tree, Pick Order, Attributes, Defenses, Freeze & Mechanics, Leveling, Checklist), Gear, Crafting & Economy (Gear, Item Lookup, Item Checker, Crafting & Augments, Market, Loot Filter), World & Endgame (Zone Maps, Endgame & Gaps, Endgame & Waystones), Reference & System (Patch Changelog, Sources, Wiki, Server Status). Tab navigation, View menu, Jump to list and cross-tab jumps follow the new order, and the last-opened tab is remembered by name so it restores correctly after the update."
+  "sha256": "25fc00cf26d1d2f30714ecd338b5f2400ce2139b319fae7d64a963e02c5b698e",
+  "size": 2290098,
+  "notes": "v1.8.2: App updates now install automatically on launch with no prompt. The app downloads and verifies the new version, closes, backs up the old files and reopens updated."
  }
 }
