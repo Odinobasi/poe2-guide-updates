@@ -9,10 +9,10 @@
   "size": 3072419
  },
  "app": {
-  "version": "1.8.3",
+  "version": "1.9.0",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "966794a485218ce0dde3cae2acc15162ab08dddbc6ba03d5e1ee5841f4a6160a",
-  "size": 2359495,
-  "notes": "v1.8.3: New Quests tab with per-character progress and Best next step, Gear & Gem Farming in Leveling, and army mission areas in Zone Maps."
+  "sha256": "94e37db58b1c94c1605c61627509465084bbe1d9dd90ba365e8c4f2d0afd8f83",
+  "size": 2397264,
+  "notes": "v1.9.0: Game Link tab with live Client.txt tracking, Ctrl+C item compare, and Gear capture of your real equipped gear and gems (no other app needed); optional Path of Building 2 import."
  }
 }
