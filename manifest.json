@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "dataVersion": "2027.01.01.1256",
- "lastUpdated": "2027-01-01T12:56:26+00:00",
- "patch": "1.0.1 Hotfix 9",
+ "dataVersion": "2027.01.02.1253",
+ "lastUpdated": "2027-01-02T12:53:42+00:00",
+ "patch": "1.0.1 Hotfix 10",
  "data": {
   "url": "guide_data.json",
-  "sha256": "4041d279757bc7f25c2969809d2c4f742516b60bb82d3a93297a0557d47cb6d3",
-  "size": 3072419
+  "sha256": "e751d8137602850d5eb68a46dc368344095f37ff0a2451144de83d5fb4fc65f3",
+  "size": 3073594
  },
  "app": {
   "version": "1.9.0",
