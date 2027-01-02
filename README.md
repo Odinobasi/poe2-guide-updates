@@ -1,6 +1,6 @@
 # poe2-guide-updates
 
-Personal update feed for my own Path of Exile 2 Cold Sorceress (Stormweaver) guide app. It is for personal use only.
+Personal update feed for my own Path of Exile 2 guide app, Wraeclast Companion (Path of Exile 2 build, leveling & character guide). It is for personal use only.
 
 Not affiliated with or endorsed by Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games. This repository contains no game art or assets.
 

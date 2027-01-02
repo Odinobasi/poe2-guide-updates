@@ -9,10 +9,10 @@
   "size": 3073594
  },
  "app": {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "url": "PoE2_ColdSorceress_Guide.zip",
-  "sha256": "94e37db58b1c94c1605c61627509465084bbe1d9dd90ba365e8c4f2d0afd8f83",
-  "size": 2397264,
-  "notes": "v1.9.0: Game Link tab with live Client.txt tracking, Ctrl+C item compare, and Gear capture of your real equipped gear and gems (no other app needed); optional Path of Building 2 import."
+  "sha256": "c366b6e78b20a045d9f61911d262bffb5b35c7f4b62ad685fa5abf1b99232d34",
+  "size": 2484471,
+  "notes": "Wraeclast Companion v1.9.1: import your character from poe.ninja with Copy PoB code (Game Link), semi-automatic refresh from the clipboard, a Character Sheet in the Characters tab with gear, skills and stats, Recommended changes and Skills & rotation based on the Maxroll Shield Wall Titan guide. The program is now named Wraeclast Companion. Automatic update checks while the app is running (every 30 minutes by default, plus after sleep or when the network returns): new guide data applies in place, and a new app version shows a ready banner with Install now and Later. Dark gold Windows title bar."
  }
 }
